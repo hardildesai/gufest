@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background-color: #000;
+  /* Match design dark theme */
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+@font-face {
+  font-family: 'ROTHEFIGHT';
+  /* Since the file is in public/fonts/, we access it via /fonts/... */
+  src: url('/fonts/rothefight-1jg1z.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LOCKONVELLINE';
+  /* Since the file is in public/fonts/, we access it via /fonts/... */
+  src: url('/fonts/LockonVelline-2Yq8.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

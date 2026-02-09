@@ -1,0 +1,409 @@
+{
+  "name": "Footer",
+  "type": "FRAME",
+  "width": 1280,
+  "height": 952,
+  "fills": [
+    {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    }
+  ],
+  "children": [
+    {
+      "name": "Frame 8",
+      "type": "FRAME",
+      "width": 1280,
+      "height": 473,
+      "fills": [],
+      "children": [
+        {
+          "name": "image 2",
+          "type": "RECTANGLE",
+          "width": 81,
+          "height": 50,
+          "fills": []
+        }
+      ]
+    },
+    {
+      "name": "Frame 9",
+      "type": "FRAME",
+      "width": 1280,
+      "height": 408,
+      "layoutMode": "HORIZONTAL",
+      "fills": [],
+      "children": [
+        {
+          "name": "Frame 12",
+          "type": "FRAME",
+          "width": 341,
+          "height": 291,
+          "layoutMode": "VERTICAL",
+          "fills": [
+            {
+              "r": 12,
+              "g": 12,
+              "b": 12
+            }
+          ],
+          "children": [
+            {
+              "name": "Group 1",
+              "type": "GROUP",
+              "width": 317.5,
+              "height": 72,
+              "fills": [],
+              "children": [
+                {
+                  "name": "GET IN TOUCH WITH US",
+                  "type": "TEXT",
+                  "width": 124.49088287353516,
+                  "height": 23,
+                  "fills": [
+                    {
+                      "r": 70,
+                      "g": 255,
+                      "b": 218
+                    }
+                  ],
+                  "characters": "GET IN TOUCH WITH US ",
+                  "style": {
+                    "fontFamily": "League Gothic",
+                    "fontSize": 20,
+                    "letterSpacing": 0,
+                    "textAlignHorizontal": "RIGHT"
+                  }
+                },
+                {
+                  "name": "tech@gandhinagaruni.ac.in",
+                  "type": "TEXT",
+                  "width": 317.5,
+                  "height": 48,
+                  "fills": [
+                    {
+                      "r": 255,
+                      "g": 255,
+                      "b": 255
+                    }
+                  ],
+                  "characters": "tech@gandhinagaruni.ac.in",
+                  "style": {
+                    "fontFamily": "League Gothic",
+                    "fontSize": 45,
+                    "letterSpacing": 0,
+                    "textAlignHorizontal": "RIGHT"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "image 2",
+              "type": "RECTANGLE",
+              "width": 193,
+              "height": 119,
+              "fills": []
+            }
+          ]
+        },
+        {
+          "name": "Frame 10",
+          "type": "FRAME",
+          "width": 215,
+          "height": 317,
+          "layoutMode": "VERTICAL",
+          "fills": [],
+          "children": [
+            {
+              "name": "QUICK LINKS",
+              "type": "TEXT",
+              "width": 215,
+              "height": 17,
+              "fills": [
+                {
+                  "r": 161,
+                  "g": 161,
+                  "b": 161
+                }
+              ],
+              "characters": "QUICK LINKS",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 20,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "WHAT’S ON",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "WHAT’S ON",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "NEWSROOM",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "NEWSROOM",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "CHRONICLES",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "CHRONICLES",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "GOVERNANCE",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "GOVERNANCE",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "ARCHIVES",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "ARCHIVES",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Frame 11",
+          "type": "FRAME",
+          "width": 215,
+          "height": 317,
+          "layoutMode": "VERTICAL",
+          "fills": [],
+          "children": [
+            {
+              "name": "CONNECT",
+              "type": "TEXT",
+              "width": 215,
+              "height": 17,
+              "fills": [
+                {
+                  "r": 161,
+                  "g": 161,
+                  "b": 161
+                }
+              ],
+              "characters": "CONNECT",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 20,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "INSTAGRAM",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "INSTAGRAM",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "FACEBOOK",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "FACEBOOK",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "LINKEDIN",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "LINKEDIN",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "WEBSITE",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "WEBSITE",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            },
+            {
+              "name": "X",
+              "type": "TEXT",
+              "width": 215,
+              "height": 51,
+              "fills": [
+                {
+                  "r": 255,
+                  "g": 255,
+                  "b": 255
+                }
+              ],
+              "characters": "X ",
+              "style": {
+                "fontFamily": "League Gothic",
+                "fontSize": 44,
+                "letterSpacing": 0,
+                "textAlignHorizontal": "RIGHT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Group 2",
+      "type": "GROUP",
+      "width": 1074,
+      "height": 48,
+      "fills": [],
+      "children": [
+        {
+          "name": "DESIGN & DEVELOPED BY WEB DEV TEAM | TECH COMMUNITY | GANDHINAGAR UNIVERSITY",
+          "type": "TEXT",
+          "width": 585,
+          "height": 37,
+          "fills": [
+            {
+              "r": 255,
+              "g": 255,
+              "b": 255
+            }
+          ],
+          "characters": "DESIGN & DEVELOPED BY WEB DEV TEAM | TECH COMMUNITY | GANDHINAGAR UNIVERSITY",
+          "style": {
+            "fontFamily": "Instrument Sans",
+            "fontSize": 13,
+            "letterSpacing": 0,
+            "textAlignHorizontal": "RIGHT"
+          }
+        },
+        {
+          "name": "Line 1",
+          "type": "LINE",
+          "width": 1074,
+          "height": 0,
+          "fills": []
+        }
+      ]
+    }
+  ]
+}
