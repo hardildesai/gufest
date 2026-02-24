@@ -32,26 +32,25 @@ export default function Hero() {
                 transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             >
                 {/* 
-                  Exact Figma layout: 
+                  Responsive layout: 
                   font-family: 'ROTHEFIGHT'
-                  left: 32px, top: 360px
-                  font-size: 128px, line-height: 1.75
+                  Scaling font sizes and positions 
                   transformed -translate-y-1/2 to align properly 
                 */}
                 <div
-                    className="absolute w-[723px]"
-                    style={{ left: '32px', top: '360px', transform: 'translateY(-50%)' }}
+                    className="absolute w-full px-4 md:px-0 md:w-[723px] left-0 md:left-[32px] top-[40%] md:top-[360px]"
+                    style={{ transform: 'translateY(-50%)' }}
                 >
-                    <h1
-                        className="text-white uppercase"
+                    <div
+                        className="text-white uppercase text-[15vw] sm:text-[80px] md:text-[96px] lg:text-[128px] leading-none md:leading-[1.75] whitespace-nowrap flex flex-col"
                         style={{
                             fontFamily: "'ROTHEFIGHT', sans-serif",
-                            fontSize: '128px',
-                            lineHeight: '1.75',
                         }}
                     >
-                        EVOLUTION TO<br />COMPETENCE
-                    </h1>
+                        <span>EVOLUTION TO</span>
+                        {/* mt-12 is the key tweak for pushing COMPETENCE down */}
+                        <span className="mt-20 md:mt-0">COMPETENCE</span>
+                    </div>
                 </div>
             </motion.div>
 

@@ -1,3 +1,5 @@
 {
+  "/chronicles/page": "app/chronicles/page.js",
+  "/newsroom/page": "app/newsroom/page.js",
   "/page": "app/page.js"
 }
