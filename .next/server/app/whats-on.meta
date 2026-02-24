@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/whats-on/layout,_N_T_/whats-on/page,_N_T_/whats-on"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/whats-on/__PAGE__",
+    "/whats-on",
+    "/_index",
+    "/_head"
+  ]
+}

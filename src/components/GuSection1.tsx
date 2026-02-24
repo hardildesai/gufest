@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef } from 'react';
 import { useScroll, useTransform, motion, MotionValue } from 'framer-motion';
 
@@ -23,31 +25,42 @@ export default function GuSection1() {
     // But to keep colors, we iterate segments.
 
     let charIndex = 0;
-    // Calculate distinct character count for mapping:
     const totalChars = content.reduce((acc, segment) => acc + segment.text.length, 0);
 
     return (
         <div className="bg-black relative w-full flex items-center justify-center py-12 md:py-20 px-4 sm:px-6 md:px-[60px]">
             <div
                 ref={container}
-                className="w-full mx-auto text-justify font-gothic text-[24px] sm:text-[32px] md:text-[50px] lg:text-[70px] leading-[0.9] tracking-[1.4px] uppercase flex flex-wrap"
+                className="w-full mx-auto text-justify font-gothic text-[24px] sm:text-[32px] md:text-[50px] lg:text-[70px] leading-[0.9] tracking-[1.4px] uppercase flex flex-wrap gap-x-[0.25em]"
             >
                 {content.map((segment, i) => {
-                    const chars = segment.text.split("");
-                    return chars.map((char, cIndex) => {
-                        const currentGlobalIndex = charIndex++;
-                        const start = currentGlobalIndex / totalChars;
-                        const end = start + (1 / totalChars);
+                    // Split by spaces but keep the words intact for measuring
+                    const words = segment.text.split(/(\s+)/);
+                    return words.map((word, wIndex) => {
+                        if (word.trim() === '') {
+                            // Advance char index for spaces to keep scroll progress accurate
+                            charIndex += word.length;
+                            return null; // Spaces are handled by gap-x now
+                        }
 
                         return (
-                            <Char
-                                key={`${i}-${cIndex}`}
-                                range={[start, end]}
-                                progress={scrollYProgress}
-                                color={segment.color}
-                            >
-                                {char}
-                            </Char>
+                            <span key={`${i}-${wIndex}`} className={`inline-block whitespace-nowrap ${segment.color}`}>
+                                {word.split("").map((char, cIndex) => {
+                                    const currentGlobalIndex = charIndex++;
+                                    const start = currentGlobalIndex / totalChars;
+                                    const end = start + (1 / totalChars);
+
+                                    return (
+                                        <Char
+                                            key={`${i}-${wIndex}-${cIndex}`}
+                                            range={[start, end]}
+                                            progress={scrollYProgress}
+                                        >
+                                            {char}
+                                        </Char>
+                                    );
+                                })}
+                            </span>
                         );
                     });
                 })}
@@ -56,14 +69,14 @@ export default function GuSection1() {
     );
 }
 
-const Char = ({ children, range, progress, color }: { children: string, range: [number, number], progress: MotionValue<number>, color: string }) => {
+const Char = ({ children, range, progress }: { children: string, range: [number, number], progress: MotionValue<number> }) => {
     const opacity = useTransform(progress, range, [0.1, 1]);
 
     return (
-        <span className="relative">
+        <span className="relative inline-block">
             <span className="opacity-10 absolute inset-0 pointer-events-none">{children}</span>
-            <motion.span style={{ opacity }} className={color}>
-                {children === " " ? "\u00A0" : children}
+            <motion.span style={{ opacity }} className="inline-block relative">
+                {children}
             </motion.span>
         </span>
     );

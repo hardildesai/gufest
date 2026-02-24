@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/archives/page": "/archives",
+  "/chronicles/page": "/chronicles",
+  "/governance/page": "/governance",
+  "/newsroom/page": "/newsroom",
+  "/page": "/",
+  "/whats-on/page": "/whats-on"
+}

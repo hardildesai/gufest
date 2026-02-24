@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+"use client";
+
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ScrollReveal, StaggerContainer, StaggerItem } from '../utils/animations';
 
@@ -64,7 +66,7 @@ export default function Footer() {
                                                 transition={{ duration: 0.2 }}
                                             >
                                                 <Link
-                                                    to={path}
+                                                    href={path}
                                                     className="font-gothic text-[28px] sm:text-[36px] md:text-[44px] leading-[0.9] hover:text-[#46FFDA] transition-colors block"
                                                 >
                                                     {item}
@@ -143,6 +145,6 @@ export default function Footer() {
                     </div>
                 </div>
             </motion.div>
-        </footer>
+        </footer >
     );
 }

@@ -1,3 +1,5 @@
+"use client";
+
 import { motion, useScroll, useTransform, useSpring, useMotionValue } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import type { ReactNode } from 'react';

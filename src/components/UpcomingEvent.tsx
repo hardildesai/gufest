@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
@@ -87,32 +89,35 @@ export default function UpcomingEvent() {
             <div className="relative w-full h-full bg-black/60 backdrop-blur-md rounded-l-[15px] overflow-hidden text-white border-l border-white/10 flex items-center">
 
                 {/* Countdown Strip - ALWAYS VISIBLE - Centered vertically */}
-                <div className={`flex flex-col items-center gap-6 font-gothic transition-all duration-500
-                    ${isExpanded ? 'absolute left-[30px]' : 'w-full justify-center'}
-                `}>
-                    <div className="flex flex-col items-center group">
-                        <span className="text-[48px] leading-none text-white group-hover:text-[#46ffda] transition-colors font-gothic">
+                <div
+                    className={`flex flex-col items-center justify-center pt-8 pb-8 transition-all duration-500
+                    ${isExpanded ? 'absolute left-[30px]' : 'w-full'}
+                `}
+                    style={{ fontFamily: "'ROTHEFIGHT', sans-serif" }}
+                >
+                    <div className="flex flex-col items-center group cursor-default">
+                        <span className="text-[72px] leading-none text-white group-hover:text-[#46ffda] transition-colors block">
                             {String(timeLeft.days).padStart(2, '0')}
                         </span>
-                        <span className="text-[10px] tracking-[3px] text-white/60 mt-1">DAYS</span>
+                        <span className="text-[12px] tracking-[0.2em] text-white/90 uppercase block mt-3">DAYS</span>
                     </div>
-                    <div className="flex flex-col items-center group">
-                        <span className="text-[48px] leading-none text-white group-hover:text-[#46ffda] transition-colors font-gothic">
+                    <div className="flex flex-col items-center group cursor-default mt-8">
+                        <span className="text-[72px] leading-none text-white group-hover:text-[#46ffda] transition-colors block">
                             {String(timeLeft.hours).padStart(2, '0')}
                         </span>
-                        <span className="text-[10px] tracking-[3px] text-white/60 mt-1">HOURS</span>
+                        <span className="text-[12px] tracking-[0.2em] text-white/90 uppercase block mt-3">HOURS</span>
                     </div>
-                    <div className="flex flex-col items-center group">
-                        <span className="text-[48px] leading-none text-white group-hover:text-[#46ffda] transition-colors font-gothic">
+                    <div className="flex flex-col items-center group cursor-default mt-8">
+                        <span className="text-[72px] leading-none text-white group-hover:text-[#46ffda] transition-colors block">
                             {String(timeLeft.minutes).padStart(2, '0')}
                         </span>
-                        <span className="text-[10px] tracking-[3px] text-white/60 mt-1">MINUTES</span>
+                        <span className="text-[12px] tracking-[0.2em] text-white/90 uppercase block mt-3">MINUTES</span>
                     </div>
-                    <div className="flex flex-col items-center group">
-                        <span className="text-[48px] leading-none text-white group-hover:text-[#46ffda] transition-colors font-gothic">
+                    <div className="flex flex-col items-center group cursor-default mt-8">
+                        <span className="text-[72px] leading-none text-white group-hover:text-[#46ffda] transition-colors block">
                             {String(timeLeft.seconds).padStart(2, '0')}
                         </span>
-                        <span className="text-[10px] tracking-[3px] text-white/60 mt-1">SECONDS</span>
+                        <span className="text-[12px] tracking-[0.2em] text-white/90 uppercase block mt-3">SECONDS</span>
                     </div>
                 </div>
 

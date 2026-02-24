@@ -1,5 +1,7 @@
+"use client";
+
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 
 export default function CelebratedMoments() {
     const bentoImages = [
@@ -129,7 +131,7 @@ export default function CelebratedMoments() {
                     whileHover={{ scale: 0.98 }}
                     transition={{ duration: 0.3 }}
                 >
-                    <Link to="/chronicles" className="text-center">
+                    <Link href="/chronicles" className="text-center">
                         <div className="text-[#666] text-[10px] md:text-[12px] tracking-[2px] uppercase mb-1">ENTER</div>
                         <div className="font-script text-[28px] sm:text-[36px] md:text-[48px] text-[#c9a850] italic">Nostalgia</div>
                     </Link>

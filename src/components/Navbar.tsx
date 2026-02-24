@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+"use client";
+
+import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState } from 'react';
 
@@ -24,7 +26,7 @@ export default function Navbar() {
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
-                <Link to="/" className="relative w-[60px] h-[37px] md:w-[81px] md:h-[50px]">
+                <Link href="/" className="relative w-[60px] h-[37px] md:w-[81px] md:h-[50px]">
                     <motion.img
                         alt="GU FEST"
                         className="size-full object-cover object-center"
@@ -48,7 +50,7 @@ export default function Navbar() {
                             }}
                         >
                             <Link
-                                to={item.path}
+                                href={item.path}
                                 className="relative font-spartan font-light text-[16px] xl:text-[20px] text-white leading-none tracking-wide group"
                             >
                                 <motion.span
@@ -113,7 +115,7 @@ export default function Navbar() {
                                     transition={{ delay: index * 0.05 }}
                                 >
                                     <Link
-                                        to={item.path}
+                                        href={item.path}
                                         onClick={() => setIsMenuOpen(false)}
                                         className="font-gothic text-[36px] text-white uppercase tracking-wide hover:text-[#46ffda] transition-colors"
                                     >
